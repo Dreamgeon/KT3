@@ -1,0 +1,26 @@
+{
+  "_comment": "复制本文件为 config.json 后填写。带 FILL_ME 的是每人不同、必须填写的项；shared 是公共项，一般不用改。config.json 含密码，已被 .gitignore，请勿提交。",
+  "shared": {
+    "vpn_server": "https://ns.smart-core.cn:440",
+    "arch13_host": "192.10.100.37",
+    "arch13_port": 22,
+    "cloud_desktop_url": "https://192.17.7.17",
+    "etx_url": "http://192.17.10.10:8080/etx/"
+  },
+  "vpn": {
+    "username": "FILL_ME_你的VPN账号",
+    "password": "FILL_ME_你的VPN密码"
+  },
+  "arch13": {
+    "username": "FILL_ME_你的arch13账号(通常与ETX/云桌面账号相同)",
+    "password": "FILL_ME_你的arch13密码",
+    "work_dir": "FILL_ME_你在arch13上的工作目录, 例如 /project/home/<账号>/.../risc_nn_riscv"
+  },
+  "gui_fallback_optional": {
+    "_comment": "仅当你的VPN没有直连arch13权限、必须走华为云桌面+ETX时才需要；直连可用时留空即可。",
+    "cloud_desktop_username": "",
+    "cloud_desktop_password": "",
+    "etx_username": "",
+    "etx_password": ""
+  }
+}

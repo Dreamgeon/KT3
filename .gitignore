@@ -1,0 +1,14 @@
+# 个人配置（含密码）——绝对不要提交
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统/编辑器杂项
+.DS_Store
+
+# 运行产物（抓取/下载/结果文件）
+captures/
+received/
+*_result*.txt
